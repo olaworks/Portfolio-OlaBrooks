@@ -1,0 +1,78 @@
+body {
+    color: #310737;
+    font-family: Inter, sans-serif;
+    font-size: .8rem;
+    background-color: #F8F3FB;
+}
+
+p {
+    font-weight: 100;
+}
+
+h1 {
+    font-weight: 500;
+}
+
+h2 {
+    text-decoration: underline;
+}
+
+.mother-mainSection {
+    width: 50%;
+    padding: 0em 30em 0em 30em;
+}
+
+.logo {
+    width: 3em;
+    opacity: 50%;
+}
+
+.logo:hover {
+    opacity: 100%;
+}
+
+.headingSection {
+    text-align: center;
+}
+
+.name-brand {
+    padding: 2em 0em;
+}
+
+.name {
+    font-size: .5em;
+    font-weight: 300;
+    letter-spacing: 1em;
+}
+
+.section {
+    padding: 5em;
+    transition-duration: 1s;
+}
+
+.Portfolio figure {
+    text-align: center;
+}
+
+.Bio, .Resume, .Portfolio, .Websites {
+    background-color: #f2edf5;
+}
+
+
+.Bio:hover, .Resume:hover, .Portfolio:hover, .Websites:hover {
+    background-color: #D0C3D2;
+
+}
+
+.img-class {
+    width: 30em;
+}
+
+figure {
+    margin: 2rem 0
+}
+
+footer {
+    text-align: center;
+}
+
